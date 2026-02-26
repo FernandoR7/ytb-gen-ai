@@ -1,0 +1,33 @@
+﻿# Environment / Secrets
+.env
+.env.*
+!.env.example
+secrets/
+*token*.pickle
+*client_secret*.json
+*service_account*.json
+
+# Generated media
+output/
+temp/
+assets/*.mp4
+assets/*.mov
+assets/*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.qodo/
